@@ -1,8 +1,8 @@
 {
-  "version": "4.114.0",
+  "version": "4.115.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.114.0.zip",
-  "sha256": "321ca5155a8c71572332244c1e90dfa033ee38ac2f1fa372aa1b7fbf5a376177",
-  "notes": "Configurações: contar o stock a partir do stock do sistema ou da última contagem",
-  "date": "2026-12-01T21:22:31.356Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.115.0.zip",
+  "sha256": "e4f4a26434eea6cee7f3602ea051f4bd11a1f4eca3d78817611e95f3b78931ed",
+  "notes": "Contagem: botão Base para escolher de onde vem o Sistema (stock da app ou uma contagem anterior)",
+  "date": "2026-12-01T21:37:10.656Z"
 }
