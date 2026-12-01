@@ -1,8 +1,8 @@
 {
-  "version": "4.113.0",
+  "version": "4.114.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.113.0.zip",
-  "sha256": "c476cd25445bc9ac2fdfb45d13959172f5c9818ff4271b29dd58048502bb11a0",
-  "notes": "Produtos parados: resumo e tabela com stock, valor e dias sem vender\nAviso App atualizada com o círculo verde claro",
-  "date": "2026-11-18T04:15:15.364Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.114.0.zip",
+  "sha256": "321ca5155a8c71572332244c1e90dfa033ee38ac2f1fa372aa1b7fbf5a376177",
+  "notes": "Configurações: contar o stock a partir do stock do sistema ou da última contagem",
+  "date": "2026-12-01T21:22:31.356Z"
 }
