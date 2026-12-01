@@ -1,8 +1,8 @@
 {
-  "version": "4.115.0",
+  "version": "4.116.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.115.0.zip",
-  "sha256": "e4f4a26434eea6cee7f3602ea051f4bd11a1f4eca3d78817611e95f3b78931ed",
-  "notes": "Contagem: botão Base para escolher de onde vem o Sistema (stock da app ou uma contagem anterior)",
-  "date": "2026-12-01T21:37:10.656Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.116.0.zip",
+  "sha256": "7ce135b1bf1dbd02fb364e10c1c031202684978c9c0a411d922ad0562927d0b8",
+  "notes": "Contagem: com uma contagem como base, o Sistema é só o que foi contado nela\nCorrigir produto: fica o número escrito (não conta como entrada nem saída)",
+  "date": "2026-12-01T22:07:09.409Z"
 }
