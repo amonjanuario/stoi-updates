@@ -1,8 +1,8 @@
 {
-  "version": "4.118.0",
+  "version": "4.119.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.118.0.zip",
-  "sha256": "2d61d7d7cbc2110f48b2b29e4b55cca835b2841fa7e38bed3c69c9d0e573f40c",
-  "notes": "Contagem: Inicial por cima e Final por baixo, com seta",
-  "date": "2026-12-02T10:53:46.032Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.119.0.zip",
+  "sha256": "2f4fb3658c1868e96d33532f57f18e781831e97030f160023c0c556e865d0cea",
+  "notes": "Stock: ao tocar num produto, só entradas; Nova entrada com data e preço de venda (tocar para mudar)",
+  "date": "2026-12-02T17:05:18.378Z"
 }
