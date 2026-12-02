@@ -1,8 +1,8 @@
 {
-  "version": "4.117.0",
+  "version": "4.118.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.117.0.zip",
-  "sha256": "51a200bd75fb6a884f8fa024325df11063b5e078fb148e7850c648ce5fb28cfe",
-  "notes": "Contagem: Início e Fim do balanço numa linha com seta; Mais opções; filtros num botão",
-  "date": "2026-12-02T10:29:56.792Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.118.0.zip",
+  "sha256": "2d61d7d7cbc2110f48b2b29e4b55cca835b2841fa7e38bed3c69c9d0e573f40c",
+  "notes": "Contagem: Inicial por cima e Final por baixo, com seta",
+  "date": "2026-12-02T10:53:46.032Z"
 }
