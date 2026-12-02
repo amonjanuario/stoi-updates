@@ -1,8 +1,8 @@
 {
-  "version": "4.116.0",
+  "version": "4.117.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.116.0.zip",
-  "sha256": "7ce135b1bf1dbd02fb364e10c1c031202684978c9c0a411d922ad0562927d0b8",
-  "notes": "Contagem: com uma contagem como base, o Sistema é só o que foi contado nela\nCorrigir produto: fica o número escrito (não conta como entrada nem saída)",
-  "date": "2026-12-01T22:07:09.409Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.117.0.zip",
+  "sha256": "51a200bd75fb6a884f8fa024325df11063b5e078fb148e7850c648ce5fb28cfe",
+  "notes": "Contagem: Início e Fim do balanço numa linha com seta; Mais opções; filtros num botão",
+  "date": "2026-12-02T10:29:56.792Z"
 }
