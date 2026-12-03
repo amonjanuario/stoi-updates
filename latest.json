@@ -1,8 +1,8 @@
 {
-  "version": "4.121.0",
+  "version": "4.122.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.121.0.zip",
-  "sha256": "b8b440ab8a050ae8f849a07ed6e3d26a783aaf7ad6bcd84d9b138e6f3ffd5bb7",
-  "notes": "Fecho: Fiado, Despesas e Transferido num só cartão (Acertos do total), com o efeito no Total a entregar",
-  "date": "2026-12-03T19:37:22.578Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.122.0.zip",
+  "sha256": "d8a107d3dd1c8cf49f1bd4af194ec62c3aeb5d0fe065b5ca6391ecbcc43e2083",
+  "notes": "Fecho: Total a entregar em forma de talão, com Fiado, Despesas e Transferido dentro",
+  "date": "2026-12-03T19:57:52.878Z"
 }
