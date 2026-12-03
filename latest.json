@@ -1,8 +1,8 @@
 {
-  "version": "4.120.0",
+  "version": "4.121.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.120.0.zip",
-  "sha256": "84b20267ead3a134691119ba32e0f313f1415d8f7ab6dddd49fde3f2ea88fc14",
-  "notes": "Fecho: Transferido — produtos que o fornecedor leva para outro armazém saem do stock e são descontados no Total a entregar",
-  "date": "2026-12-03T19:10:28.072Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.121.0.zip",
+  "sha256": "b8b440ab8a050ae8f849a07ed6e3d26a783aaf7ad6bcd84d9b138e6f3ffd5bb7",
+  "notes": "Fecho: Fiado, Despesas e Transferido num só cartão (Acertos do total), com o efeito no Total a entregar",
+  "date": "2026-12-03T19:37:22.578Z"
 }
