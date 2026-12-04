@@ -1,8 +1,8 @@
 {
-  "version": "4.133.0",
+  "version": "4.134.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.133.0.zip",
-  "sha256": "a564edc581aef687434a4e324d648380a8c4ba6fa5c8541aece2a5d18c6314c9",
-  "notes": "Stock com quadros em estilo talão (tocar e manter para partilhar ou guardar), sino fora do grupo, ícone de refrescar corrigido, diagnóstico das notificações",
-  "date": "2026-12-04T14:04:06.801Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.134.0.zip",
+  "sha256": "9d20b0433c567802ba67cf3978bfc0eda9e549fe69cd45df5a4d3b90e7d1f74a",
+  "notes": "Stock: quadro Desde a contagem (devia haver agora) e coluna Dura (dias até acabar)",
+  "date": "2026-12-04T19:01:44.758Z"
 }
