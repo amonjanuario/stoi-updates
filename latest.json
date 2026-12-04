@@ -1,8 +1,8 @@
 {
-  "version": "4.131.0",
+  "version": "4.132.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.131.0.zip",
-  "sha256": "1eed79cf3d0c662a6d51206050f2876cffce975ba5cfc29a1befb59eceabe33c",
-  "notes": "Notificações na barra do Android para mensagens e avisos da loja (precisa da APK 182). Definições → Alertas mostra se estão ligadas.",
-  "date": "2026-12-04T06:58:17.003Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.132.0.zip",
+  "sha256": "ca496397189a64212a89e5011668d4f7cbb996a4cfef0e1a24c7f0a7ba651cf1",
+  "notes": "Notificações com a app fechada (precisa da APK 183). Mensagens e avisos da loja chegam à barra do Android mesmo com o Stoi fechado.",
+  "date": "2026-12-04T12:35:30.534Z"
 }
