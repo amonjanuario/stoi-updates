@@ -1,8 +1,8 @@
 {
-  "version": "4.132.0",
+  "version": "4.133.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.132.0.zip",
-  "sha256": "ca496397189a64212a89e5011668d4f7cbb996a4cfef0e1a24c7f0a7ba651cf1",
-  "notes": "Notificações com a app fechada (precisa da APK 183). Mensagens e avisos da loja chegam à barra do Android mesmo com o Stoi fechado.",
-  "date": "2026-12-04T12:35:30.534Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.133.0.zip",
+  "sha256": "a564edc581aef687434a4e324d648380a8c4ba6fa5c8541aece2a5d18c6314c9",
+  "notes": "Stock com quadros em estilo talão (tocar e manter para partilhar ou guardar), sino fora do grupo, ícone de refrescar corrigido, diagnóstico das notificações",
+  "date": "2026-12-04T14:04:06.801Z"
 }
