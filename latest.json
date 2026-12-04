@@ -1,8 +1,8 @@
 {
-  "version": "4.124.0",
+  "version": "4.125.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.124.0.zip",
-  "sha256": "cbdf6ac531eb9add59b02aa16852986d9485ccd5f3780e732be9098d46308f19",
-  "notes": "Fecho: todos os quadros no estilo talão (Controlo de mercadoria, Produtos vendidos, Entradas, Saídas, Stock atual, Movimento de produtos)",
-  "date": "2026-12-04T03:08:36.802Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.125.0.zip",
+  "sha256": "8401175be53e9eb10f284b5b00102407fb869073e2e15c62ab4c8f0c3c6b1ea6",
+  "notes": "Produtos vendidos: sem a nota \"sem registo\" em cada linha",
+  "date": "2026-12-04T03:21:52.645Z"
 }
