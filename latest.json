@@ -1,8 +1,8 @@
 {
-  "version": "4.130.0",
+  "version": "4.131.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.130.0.zip",
-  "sha256": "a271c03a5bf69c5dc809ec417aadd16052a055551ceaa008dab44fb6e51cdc43",
-  "notes": "Lista para pedir na página Stock (acabou/pouco, talão com nome da loja, enviar no chat, copiar, foto). Sino com a mesma regra de pouco da página Stock.",
-  "date": "2026-12-04T06:47:34.841Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.131.0.zip",
+  "sha256": "1eed79cf3d0c662a6d51206050f2876cffce975ba5cfc29a1befb59eceabe33c",
+  "notes": "Notificações na barra do Android para mensagens e avisos da loja (precisa da APK 182). Definições → Alertas mostra se estão ligadas.",
+  "date": "2026-12-04T06:58:17.003Z"
 }
