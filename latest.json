@@ -1,8 +1,8 @@
 {
-  "version": "4.128.0",
+  "version": "4.129.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.128.0.zip",
-  "sha256": "efd7f790ed0d86511772c42bfb6bfcba9fd133590e451415374ef70d08b32544",
-  "notes": "Menu ⋮ no topo do Fecho e do Ver balanço: Confirmar/Guardar e Exportar como botões, e a lista dos fechos/balanços guardados",
-  "date": "2026-12-04T04:48:24.359Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.129.0.zip",
+  "sha256": "2fb9706d1bc5c75496839706324a68cab3f5d88f3a03c154e09b0ae36d287d3b",
+  "notes": "Fecho: tocar e manter num quadro para o partilhar como foto, guardar ou enviar no chat (foto ou quadro)",
+  "date": "2026-12-04T04:56:24.029Z"
 }
