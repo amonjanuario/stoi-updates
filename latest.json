@@ -1,8 +1,8 @@
 {
-  "version": "4.123.0",
+  "version": "4.124.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.123.0.zip",
-  "sha256": "b15a4eb89e1a3dc77daf0fb356b83115c635fd1ea32372f39fe8f11800e577b0",
-  "notes": "Despesa em linhas soltas: Categoria e Pago com abrem as opções por baixo; Outras pede a descrição; interruptores para gaveta e fornecedor",
-  "date": "2026-12-04T02:52:56.812Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.124.0.zip",
+  "sha256": "cbdf6ac531eb9add59b02aa16852986d9485ccd5f3780e732be9098d46308f19",
+  "notes": "Fecho: todos os quadros no estilo talão (Controlo de mercadoria, Produtos vendidos, Entradas, Saídas, Stock atual, Movimento de produtos)",
+  "date": "2026-12-04T03:08:36.802Z"
 }
