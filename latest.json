@@ -1,8 +1,8 @@
 {
-  "version": "4.125.0",
+  "version": "4.126.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.125.0.zip",
-  "sha256": "8401175be53e9eb10f284b5b00102407fb869073e2e15c62ab4c8f0c3c6b1ea6",
-  "notes": "Produtos vendidos: sem a nota \"sem registo\" em cada linha",
-  "date": "2026-12-04T03:21:52.645Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.126.0.zip",
+  "sha256": "068a096e80bb4afce911eac7c5c7315d25fffa06c1c52c741b49282fc0489490",
+  "notes": "Fecho: escolher e ordenar os quadros em duas listas (no ecrã, arrastar ⠿; escondidos, ＋)",
+  "date": "2026-12-04T03:34:18.055Z"
 }
