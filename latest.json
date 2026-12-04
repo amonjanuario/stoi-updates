@@ -1,8 +1,8 @@
 {
-  "version": "4.127.0",
+  "version": "4.128.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.127.0.zip",
-  "sha256": "89b2616e59bb1fd6623f4ff769ed6ae374bdbf5a6670c2aa2895426c6fe6e120",
-  "notes": "Filtros com duas listas em toda a app; filtro do balanço em linhas com calendário no Período",
-  "date": "2026-12-04T04:06:06.453Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.128.0.zip",
+  "sha256": "efd7f790ed0d86511772c42bfb6bfcba9fd133590e451415374ef70d08b32544",
+  "notes": "Menu ⋮ no topo do Fecho e do Ver balanço: Confirmar/Guardar e Exportar como botões, e a lista dos fechos/balanços guardados",
+  "date": "2026-12-04T04:48:24.359Z"
 }
