@@ -1,8 +1,8 @@
 {
-  "version": "4.134.0",
+  "version": "4.135.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.134.0.zip",
-  "sha256": "9d20b0433c567802ba67cf3978bfc0eda9e549fe69cd45df5a4d3b90e7d1f74a",
-  "notes": "Stock: quadro Desde a contagem (devia haver agora) e coluna Dura (dias até acabar)",
-  "date": "2026-12-04T19:01:44.758Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.135.0.zip",
+  "sha256": "49a2c45d90e817f17f0cffa0aa4472d7e6575ef4629ef7b2bc23c4feb38a463a",
+  "notes": "Simplificação: Stock sem botões duplicados, 'stock' em toda a app, ordem dos quadros pelos filtros, app mais leve. Contagem com categorias, resumo, linhas mais baixas e deslizar (→ atualizar, ← tirar com Anular).",
+  "date": "2026-12-05T13:24:19.595Z"
 }
