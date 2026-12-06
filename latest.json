@@ -1,8 +1,8 @@
 {
-  "version": "4.141.0",
+  "version": "4.142.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.141.0.zip",
-  "sha256": "8ae10da2ecec542b34a35a81577fea20b24de27d3688bda7ee0df70d2ea585a6",
-  "notes": "Stock: cabeçalho numa linha com pesquisa, categoria, situação e datas",
-  "date": "2026-12-06T15:04:30.098Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.142.0.zip",
+  "sha256": "00dc7a3f13774c837f74a122d967dba02a656a82fa00d8be99badece3ad28049",
+  "notes": "Contagem: novo cabeçalho com Contar stock (1.ª e 2.ª contagem), Ver balanço e Fazer fecho; novos ícones",
+  "date": "2026-12-06T16:23:30.669Z"
 }
