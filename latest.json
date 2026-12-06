@@ -1,8 +1,8 @@
 {
-  "version": "4.137.0",
+  "version": "4.138.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.137.0.zip",
-  "sha256": "1f50ba9602e018bf4628c6884a1b2fedd37e428dd9a315ee58cb433f3894ec4a",
-  "notes": "Novo ícone da barra de notificações: saco com S (precisa do APK novo)",
-  "date": "2026-12-06T11:07:11.508Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.138.0.zip",
+  "sha256": "a3e10172ecfd289dd67f267897b0955e87532206031534602ae27cfe769f3d68",
+  "notes": "Barra de baixo (Produtos, Stock, Vender, Contagem, Notificações, Mais), menu Mais em pop-up, ícones de produtos em linha, sino passa para Notificações",
+  "date": "2026-12-06T13:20:33.254Z"
 }
