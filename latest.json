@@ -1,8 +1,8 @@
 {
-  "version": "4.140.0",
+  "version": "4.141.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.140.0.zip",
-  "sha256": "d48ff38b3ffce6a33ed664d6f4d251e7cc03ec16e4f104e27cfc5ef5e929b5a1",
-  "notes": "Produtos: pesquisa, Produtos/Categorias, filtro e + numa só linha no topo; lista de Vendas passa por baixo da barra",
-  "date": "2026-12-06T14:39:43.201Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.141.0.zip",
+  "sha256": "8ae10da2ecec542b34a35a81577fea20b24de27d3688bda7ee0df70d2ea585a6",
+  "notes": "Stock: cabeçalho numa linha com pesquisa, categoria, situação e datas",
+  "date": "2026-12-06T15:04:30.098Z"
 }
