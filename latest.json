@@ -1,8 +1,8 @@
 {
-  "version": "4.142.0",
+  "version": "4.143.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.142.0.zip",
-  "sha256": "00dc7a3f13774c837f74a122d967dba02a656a82fa00d8be99badece3ad28049",
-  "notes": "Contagem: novo cabeçalho com Contar stock (1.ª e 2.ª contagem), Ver balanço e Fazer fecho; novos ícones",
-  "date": "2026-12-06T16:23:30.669Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.143.0.zip",
+  "sha256": "eb09cb8c0751fb6f3b6dd5af6a8df8141a67d83686d39d96fe8f052c9e22e3d2",
+  "notes": "Contagem: a contagem em curso abre numa janela; Concluir fecha logo; botão Em curso no cabeçalho",
+  "date": "2026-12-06T17:00:21.806Z"
 }
