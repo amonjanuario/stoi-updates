@@ -1,8 +1,8 @@
 {
-  "version": "4.138.0",
+  "version": "4.139.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.138.0.zip",
-  "sha256": "a3e10172ecfd289dd67f267897b0955e87532206031534602ae27cfe769f3d68",
-  "notes": "Barra de baixo (Produtos, Stock, Vender, Contagem, Notificações, Mais), menu Mais em pop-up, ícones de produtos em linha, sino passa para Notificações",
-  "date": "2026-12-06T13:20:33.254Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.139.0.zip",
+  "sha256": "843ec5fdc90e744e46be5e7c786e240fc70a6b9aeaae2d2590556537f3d196ed",
+  "notes": "Botão Alertas na barra abre as Mensagens (Notificações e Conversas); botão de enviar mais pequeno",
+  "date": "2026-12-06T13:47:16.459Z"
 }
