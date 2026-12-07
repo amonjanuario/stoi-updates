@@ -1,8 +1,8 @@
 {
-  "version": "4.146.0",
+  "version": "4.147.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.146.0.zip",
-  "sha256": "9b8182c511a72e011305d4595c4e651b98d001780b26aa70f1e00fe132b76ff4",
-  "notes": "Contagem: ações no cabeçalho (guardar, partilhar, histórico) dentro da barra; tons ajustados",
-  "date": "2026-12-07T09:38:37.416Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.147.0.zip",
+  "sha256": "556d53abf2026438c8e66c7e3cc357bb44cdec8b1a02ee03d9aa48f9cce25eca",
+  "notes": "Contagem: margem à volta do grupo dos três botões dentro da barra",
+  "date": "2026-12-07T10:34:27.902Z"
 }
