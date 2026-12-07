@@ -1,8 +1,8 @@
 {
-  "version": "4.148.0",
+  "version": "4.149.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.148.0.zip",
-  "sha256": "faaf51e4106b13ed9b3ca3a99193e407f997fffbac33443c15b690ff27a87046",
-  "notes": "Mensagens: Conversas e Notificações no cabeçalho, com ícones novos",
-  "date": "2026-12-07T12:03:10.569Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.149.0.zip",
+  "sha256": "359190b44f02b0ce91cef2820e3be1cfeb5ce43172c229c9f47832f897941030",
+  "notes": "Mensagens: separador Alertas; novo ícone na barra de baixo (envelope com alerta)",
+  "date": "2026-12-07T17:44:08.441Z"
 }
