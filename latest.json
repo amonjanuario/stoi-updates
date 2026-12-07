@@ -1,8 +1,8 @@
 {
-  "version": "4.150.0",
+  "version": "4.151.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.150.0.zip",
-  "sha256": "eccf979629d33291c3f3cfeeeb2c7aeeecc09509ee5f53a58205ce4d561ee8a4",
-  "notes": "Conversas em cartões (Equipa e Privadas) e Nova conversa na lista",
-  "date": "2026-12-07T18:00:28.962Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.151.0.zip",
+  "sha256": "0a916888d60b19b1f164414919e6d87fd7f7c3150d1f4140bd6eb9396d11aabb",
+  "notes": "Nova conversa com pesquisa, botão de mensagem e quem está online",
+  "date": "2026-12-07T18:05:34.247Z"
 }
