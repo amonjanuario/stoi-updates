@@ -1,8 +1,8 @@
 {
-  "version": "4.152.0",
+  "version": "4.153.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.152.0.zip",
-  "sha256": "ec2b6600184f67d6c212b5359b8c0f62554325d2777cdb74074c94e83ccde2c1",
-  "notes": "Vender: pesquisa com separadores e botões no cabeçalho",
-  "date": "2026-12-07T18:30:25.197Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.153.0.zip",
+  "sha256": "cf18281c0a6289f93fd9beadea0fa569c3bd2b7d1fc56d298611fca13505ce15",
+  "notes": "Relatórios em talão numa janela; Clientes no menu Mais; novos ícones em Vender",
+  "date": "2026-12-07T18:57:01.711Z"
 }
