@@ -1,8 +1,8 @@
 {
-  "version": "4.144.0",
+  "version": "4.145.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.144.0.zip",
-  "sha256": "eb2754f61aa6e76fb7d95feed8d44439a060f7ad99011e52f3534a66efffe747",
-  "notes": "Contagem: Balanço e Fecho abrem na mesma página, com Guardar/Confirmar, Exportar e Histórico em baixo",
-  "date": "2026-12-06T18:57:33.838Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.145.0.zip",
+  "sha256": "29f03d11b8af4b94fd0217aaf87ffa87c80977ab377428d6e16f581681c959b3",
+  "notes": "Contagem: o botão ativo do cabeçalho mostra o nome (Contar stock, Ver balanço, Fazer fecho); novo ícone da balança",
+  "date": "2026-12-07T06:11:53.745Z"
 }
