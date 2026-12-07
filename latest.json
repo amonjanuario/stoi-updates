@@ -1,8 +1,8 @@
 {
-  "version": "4.149.0",
+  "version": "4.150.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.149.0.zip",
-  "sha256": "359190b44f02b0ce91cef2820e3be1cfeb5ce43172c229c9f47832f897941030",
-  "notes": "Mensagens: separador Alertas; novo ícone na barra de baixo (envelope com alerta)",
-  "date": "2026-12-07T17:44:08.441Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.150.0.zip",
+  "sha256": "eccf979629d33291c3f3cfeeeb2c7aeeecc09509ee5f53a58205ce4d561ee8a4",
+  "notes": "Conversas em cartões (Equipa e Privadas) e Nova conversa na lista",
+  "date": "2026-12-07T18:00:28.962Z"
 }
