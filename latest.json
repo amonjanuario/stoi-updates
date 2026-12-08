@@ -1,8 +1,8 @@
 {
-  "version": "4.175.0",
+  "version": "4.176.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.175.0.zip",
-  "sha256": "883a0608f9150bd07a557c3f9b2c2b2f3bd54fb60c65010450df38d07c134c71",
-  "notes": "Stock: marcar produtos na tabela (tocar e manter) e partilhar só os marcados",
-  "date": "2026-12-08T18:14:34.868Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.176.0.zip",
+  "sha256": "8324b84d7bf2d72c297990cb855791975ed839e0a256cfdddaffb8e502f03a08",
+  "notes": "Stock: pesquisa e barra Filtro maiores",
+  "date": "2026-12-08T18:52:33.235Z"
 }
