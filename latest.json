@@ -1,8 +1,8 @@
 {
-  "version": "4.163.0",
+  "version": "4.164.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.163.0.zip",
-  "sha256": "30ba6a3b9ff63df51fb67e16a6b2b311543dd443e620be585a15f8ae40a54977",
-  "notes": "Janelas de escolha (categorias, situação) iguais à Categoria de Vender",
-  "date": "2026-12-08T12:29:00.697Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.164.0.zip",
+  "sha256": "4362c177c65694807c255efaa1def269dd333ca7e7fc20193a28f54c1fbe29dd",
+  "notes": "Deslizar para atualizar só no topo da lista; selo e pesquisa do Chat com a mesma altura",
+  "date": "2026-12-08T13:04:18.699Z"
 }
