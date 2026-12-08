@@ -1,8 +1,8 @@
 {
-  "version": "4.160.0",
+  "version": "4.161.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.160.0.zip",
-  "sha256": "b4a40ee8fab8c2cbb97149b7bb0c673829bc4ae0169b330cb7f10f9725b96a95",
-  "notes": "Mensagens e Alertas: pesquisa sempre à vista com Chat e Alertas agrupados em castanho",
-  "date": "2026-12-08T09:51:47.040Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.161.0.zip",
+  "sha256": "11ae8d1ffb071fab3699e2cbec3ab6c2b5972518108fdab919e89807805f26d2",
+  "notes": "Puxar para atualizar em Vender já não abre a Conta",
+  "date": "2026-12-08T10:45:08.760Z"
 }
