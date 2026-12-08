@@ -1,8 +1,8 @@
 {
-  "version": "4.154.0",
+  "version": "4.155.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.154.0.zip",
-  "sha256": "3f8932a8e0d7ca3fd2077eb2edac0a0b0a4fafb371c2995ad0c72832b5bd2c68",
-  "notes": "Categorias de Vender numa janela com as cores do menu Mais",
-  "date": "2026-12-07T19:14:02.489Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.155.0.zip",
+  "sha256": "e4570550539e682ba7607ddb4e3f019d0e8de1f998b60d6518a09e7758823773",
+  "notes": "Categorias de Vender com caixas de seleção: escolhem-se várias",
+  "date": "2026-12-08T03:44:55.856Z"
 }
