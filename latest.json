@@ -1,8 +1,8 @@
 {
-  "version": "4.174.0",
+  "version": "4.175.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.174.0.zip",
-  "sha256": "383cc380350ff174f3b7b4495a61549a35e496da048b30d9121939f36c3f207b",
-  "notes": "Stock: barra Filtro e Partilhar (foto, chat, guardar, exportar); Ver tudo colado às tabelas",
-  "date": "2026-12-08T18:00:55.767Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.175.0.zip",
+  "sha256": "883a0608f9150bd07a557c3f9b2c2b2f3bd54fb60c65010450df38d07c134c71",
+  "notes": "Stock: marcar produtos na tabela (tocar e manter) e partilhar só os marcados",
+  "date": "2026-12-08T18:14:34.868Z"
 }
