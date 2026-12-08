@@ -1,8 +1,8 @@
 {
-  "version": "4.159.0",
+  "version": "4.160.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.159.0.zip",
-  "sha256": "66457566718afa7574c015451b51878046f504b36d5bae710b5943e7d9a8d9fe",
-  "notes": "Relatórios dentro de Vender; puxar para atualizar sem brecha; pesquisa com a cor do cabeçalho",
-  "date": "2026-12-08T09:08:09.634Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.160.0.zip",
+  "sha256": "b4a40ee8fab8c2cbb97149b7bb0c673829bc4ae0169b330cb7f10f9725b96a95",
+  "notes": "Mensagens e Alertas: pesquisa sempre à vista com Chat e Alertas agrupados em castanho",
+  "date": "2026-12-08T09:51:47.040Z"
 }
