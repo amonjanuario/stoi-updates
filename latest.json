@@ -1,8 +1,8 @@
 {
-  "version": "4.172.0",
+  "version": "4.173.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.172.0.zip",
-  "sha256": "6150ad911d93a07f31e9f52d92db14a9f148e735752ba31b53a9462d7f57720b",
-  "notes": "Stock: quadros em grelha",
-  "date": "2026-12-08T16:43:14.489Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.173.0.zip",
+  "sha256": "c07870e96eb1ac35d071c472270a14fc5674ed00c18828cc894b29a0d5321059",
+  "notes": "Stock: tabelas soltas sem cartão, títulos com ponto e data em pílula, aviso Repor colado à tabela",
+  "date": "2026-12-08T17:14:41.136Z"
 }
