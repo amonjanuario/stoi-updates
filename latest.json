@@ -1,8 +1,8 @@
 {
-  "version": "4.156.0",
+  "version": "4.157.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.156.0.zip",
-  "sha256": "e12e97b443f31aa0bca22d909184003a5a0c1ec55bc976afdd221469d73c0c8a",
-  "notes": "Mensagens e Alertas com novo cabeçalho, círculos e cartões compactos; categorias de Vender com escolha múltipla",
-  "date": "2026-12-08T04:37:38.958Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.157.0.zip",
+  "sha256": "b7a6d145125cc8a08592891023ffb917b73ed3741c717e2660f02a9ab68bd9e9",
+  "notes": "Cabeçalhos com cor própria e linha em todo o app; balão e sino lado a lado em Mensagens e Alertas",
+  "date": "2026-12-08T05:08:37.544Z"
 }
