@@ -1,8 +1,8 @@
 {
-  "version": "4.157.0",
+  "version": "4.158.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.157.0.zip",
-  "sha256": "b7a6d145125cc8a08592891023ffb917b73ed3741c717e2660f02a9ab68bd9e9",
-  "notes": "Cabeçalhos com cor própria e linha em todo o app; balão e sino lado a lado em Mensagens e Alertas",
-  "date": "2026-12-08T05:08:37.544Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.158.0.zip",
+  "sha256": "10fd145e898201546b11f6360d2db9f62126b3918ab4a3b1e4d4f5cd4d2f9163",
+  "notes": "Barra de estado do Android com a cor do cabeçalho",
+  "date": "2026-12-08T05:36:27.888Z"
 }
