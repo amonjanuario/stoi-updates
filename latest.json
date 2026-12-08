@@ -1,8 +1,8 @@
 {
-  "version": "4.170.0",
+  "version": "4.171.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.170.0.zip",
-  "sha256": "c55bd67dec2ceb9fce650a407dbf106857b60e21a872d8962a71323684e0aeb5",
-  "notes": "Filtro com botões redondos e ícones maiores",
-  "date": "2026-12-08T16:30:08.431Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.171.0.zip",
+  "sha256": "0e6517cb853b516c2957be6cc0a4f5da22638cc3026c0d26ff8662fd87017496",
+  "notes": "Filtro e pesquisa do Stock mais baixos",
+  "date": "2026-12-08T16:37:27.463Z"
 }
