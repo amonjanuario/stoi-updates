@@ -1,8 +1,8 @@
 {
-  "version": "4.155.0",
+  "version": "4.156.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.155.0.zip",
-  "sha256": "e4570550539e682ba7607ddb4e3f019d0e8de1f998b60d6518a09e7758823773",
-  "notes": "Categorias de Vender com caixas de seleção: escolhem-se várias",
-  "date": "2026-12-08T03:44:55.856Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.156.0.zip",
+  "sha256": "e12e97b443f31aa0bca22d909184003a5a0c1ec55bc976afdd221469d73c0c8a",
+  "notes": "Mensagens e Alertas com novo cabeçalho, círculos e cartões compactos; categorias de Vender com escolha múltipla",
+  "date": "2026-12-08T04:37:38.958Z"
 }
