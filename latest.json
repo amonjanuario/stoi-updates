@@ -1,8 +1,8 @@
 {
-  "version": "4.166.0",
+  "version": "4.167.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.166.0.zip",
-  "sha256": "d96cd033b11557ba3b27e57cf296182ca8ea86eb392897777ae58fadd161a41f",
-  "notes": "Vender: números grandes em Hoje, Recibos e Conta",
-  "date": "2026-12-08T13:31:33.417Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.167.0.zip",
+  "sha256": "bd7b1dedb101bd0b43d256b02dd71addee719ca60ccdb8a6bf6f0753f653808b",
+  "notes": "Fecho: filtro em grupo só com ícones",
+  "date": "2026-12-08T14:49:07.091Z"
 }
