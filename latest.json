@@ -1,8 +1,8 @@
 {
-  "version": "4.190.0",
+  "version": "4.191.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.190.0.zip",
-  "sha256": "6d45c522fb871e41be44da014a9c57bcdd0379ef4aadf51c285a389a01ff15f4",
-  "notes": "Alertas: filtro Stock | Fecho com cápsula; botão Ver tabela com resumo e detalhe",
-  "date": "2026-12-09T10:22:43.797Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.191.0.zip",
+  "sha256": "5e53e3d8caf949e9255922b9edb11673dc7d6a7f579f6a7818363b6a411ced80",
+  "notes": "Alertas: novos ícones para Esgotou, Pouco e Entradas",
+  "date": "2026-12-09T10:43:42.071Z"
 }
