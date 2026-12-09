@@ -1,8 +1,8 @@
 {
-  "version": "4.196.0",
+  "version": "4.197.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.196.0.zip",
-  "sha256": "1910742a0168a9fae1ed86fa3a14fa816e302647c9716a641b1ba5e39da26e38",
-  "notes": "Deslizar cartões sem buraco branco nos cantos",
-  "date": "2026-12-09T13:01:55.941Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.197.0.zip",
+  "sha256": "c2b09a0179604ef32e32829974f90a998b0ab8f895de2b970429c3a42a3f286a",
+  "notes": "Arquivados: ícone na barra dos Alertas com calendário, categoria e Repor",
+  "date": "2026-12-09T16:55:49.007Z"
 }
