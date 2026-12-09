@@ -1,8 +1,8 @@
 {
-  "version": "4.187.0",
+  "version": "4.188.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.187.0.zip",
-  "sha256": "abc4622219b5e63039e63dea5165001b859a391bbb5515c1e4bd48adc5db6ac5",
-  "notes": "Vender: puxar atualiza a app",
-  "date": "2026-12-09T08:28:15.344Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.188.0.zip",
+  "sha256": "b4d35aba4a974e02c83143ed55681241f7abdda524a5bf61ce26a6f38810d2f3",
+  "notes": "Alertas sem o botão Nova conversa",
+  "date": "2026-12-09T08:33:06.782Z"
 }
