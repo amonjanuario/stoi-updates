@@ -1,8 +1,8 @@
 {
-  "version": "4.184.0",
+  "version": "4.185.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.184.0.zip",
-  "sha256": "90124ae3c7a485574642b67c18a4b709834fc3132f91539acfaa3ebbf83c07f9",
-  "notes": "Contagem e Fecho no estilo do Stock",
-  "date": "2026-12-09T07:56:02.663Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.185.0.zip",
+  "sha256": "ad165ff5227b5533e8eb05df3d816e5a278858408c2ecf66d08f2fff6e5deb9c",
+  "notes": "Relatórios no estilo do Stock",
+  "date": "2026-12-09T08:07:16.545Z"
 }
