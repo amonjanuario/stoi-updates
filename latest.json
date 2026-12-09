@@ -1,8 +1,8 @@
 {
-  "version": "4.188.0",
+  "version": "4.189.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.188.0.zip",
-  "sha256": "b4d35aba4a974e02c83143ed55681241f7abdda524a5bf61ce26a6f38810d2f3",
-  "notes": "Alertas sem o botão Nova conversa",
-  "date": "2026-12-09T08:33:06.782Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.189.0.zip",
+  "sha256": "728ca8d8ac7cb05b878186833a898a10369748b927d48d59713328a824854340",
+  "notes": "Alertas por assunto: um cartão por tipo, detalhe no próprio cartão, entradas repetidas e botões para agir",
+  "date": "2026-12-09T08:59:33.457Z"
 }
