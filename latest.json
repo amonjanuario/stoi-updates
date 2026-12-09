@@ -1,8 +1,8 @@
 {
-  "version": "4.179.0",
+  "version": "4.180.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.179.0.zip",
-  "sha256": "48f3bfe78023e27d86b52141e39342d4c09fd462e94fbd490e0d8f2cc86f9b6e",
-  "notes": "Stock: barra de seleção a flutuar por cima do menu; partilhar com modelos guardados e escolha do que aparece (imagem ou texto); barra verde já não passa para outras páginas; datas nos títulos",
-  "date": "2026-12-09T04:59:12.135Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.180.0.zip",
+  "sha256": "66dae8468145d394c1ee5d532ac8397a4c78d3ff4fcd909b5cb3ad386fb4ba0e",
+  "notes": "Partilha: modelo num menu, ícones do que aparece, botões numa barra com Partilhar; títulos editáveis; Entradas; contorno da tabela",
+  "date": "2026-12-09T06:08:08.242Z"
 }
