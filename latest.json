@@ -1,8 +1,8 @@
 {
-  "version": "4.177.0",
+  "version": "4.178.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.177.0.zip",
-  "sha256": "4952a139629c9f69ff423c637e08cc3bccf68715d0beebcdb9f5d053e8658e9f",
-  "notes": "Stock: texto Partilhar visível e ícones que cabem sempre no ecrã",
-  "date": "2026-12-09T02:31:58.620Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.178.0.zip",
+  "sha256": "833114531e7543f736f078f3245de9218e00af535eb35e10e3cb41668652bb5c",
+  "notes": "Stock: Filtro e Partilhar com o mesmo tamanho e número de marcados ao lado de Partilhar",
+  "date": "2026-12-09T02:44:19.044Z"
 }
