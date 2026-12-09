@@ -1,8 +1,8 @@
 {
-  "version": "4.198.0",
+  "version": "4.199.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.198.0.zip",
-  "sha256": "8bb37701fabd3dc8c586787220ba5e0fb4db9d2eb75b908a4160efdc78ee2f23",
-  "notes": "Tocar no resumo dos alertas abre a página Alertas no filtro certo",
-  "date": "2026-12-09T17:43:05.017Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.199.0.zip",
+  "sha256": "1c12e6bb15e45bbc344db237bd496051520e768a41ac9fb9fc39b4325595ca70",
+  "notes": "Notificações com ícone por tipo e botões: Responder, Marcar como lida, Pedir, Visto, Abrir",
+  "date": "2026-12-09T18:32:16.099Z"
 }
