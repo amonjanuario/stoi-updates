@@ -1,8 +1,8 @@
 {
-  "version": "4.185.0",
+  "version": "4.186.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.185.0.zip",
-  "sha256": "ad165ff5227b5533e8eb05df3d816e5a278858408c2ecf66d08f2fff6e5deb9c",
-  "notes": "Relatórios no estilo do Stock",
-  "date": "2026-12-09T08:07:16.545Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.186.0.zip",
+  "sha256": "4e2f4504310870de8bbc5660e4abcdd43ea14cd97ca755f7dd796460d5fbe1db",
+  "notes": "Barra azul para atualizar",
+  "date": "2026-12-09T08:14:54.418Z"
 }
