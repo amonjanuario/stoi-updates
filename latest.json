@@ -1,8 +1,8 @@
 {
-  "version": "4.181.0",
+  "version": "4.182.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.181.0.zip",
-  "sha256": "2ee75ea48cc890e2fcd364f5f530335bb37ed5a73d11db6b2c93fa7343d261da",
-  "notes": "Partilhar no título do quadro: marcar produtos mostra Limpar e Partilhar; toque longo num quadro mostra Partilhar",
-  "date": "2026-12-09T06:43:11.294Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.182.0.zip",
+  "sha256": "38333a1f8c6dfe2a6dccb87f3332f4213546f42a038da88cddb063f8358b7747",
+  "notes": "Vender em primeiro na barra; Apagar entradas dentro do filtro Datas; cantos arredondados nas tabelas com Total",
+  "date": "2026-12-09T07:11:54.545Z"
 }
