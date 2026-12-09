@@ -1,8 +1,8 @@
 {
-  "version": "4.191.0",
+  "version": "4.192.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.191.0.zip",
-  "sha256": "5e53e3d8caf949e9255922b9edb11673dc7d6a7f579f6a7818363b6a411ced80",
-  "notes": "Alertas: novos ícones para Esgotou, Pouco e Entradas",
-  "date": "2026-12-09T10:43:42.071Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.192.0.zip",
+  "sha256": "0d371fe9d49dd0cefe313ac11369daebefdf448403b65a546087ef208167080b",
+  "notes": "Alertas: filtro com cápsula cinzenta à esquerda; novos ícones de Pouco e Entradas",
+  "date": "2026-12-09T11:10:50.290Z"
 }
