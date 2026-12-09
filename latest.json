@@ -1,8 +1,8 @@
 {
-  "version": "4.182.0",
+  "version": "4.183.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.182.0.zip",
-  "sha256": "38333a1f8c6dfe2a6dccb87f3332f4213546f42a038da88cddb063f8358b7747",
-  "notes": "Vender em primeiro na barra; Apagar entradas dentro do filtro Datas; cantos arredondados nas tabelas com Total",
-  "date": "2026-12-09T07:11:54.545Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.183.0.zip",
+  "sha256": "34dae3b42c7bf40dc11576f619a2898133942c8b94feffc4dda1960c9982dcd9",
+  "notes": "Entradas por data (mais recente primeiro)",
+  "date": "2026-12-09T07:31:36.299Z"
 }
