@@ -1,8 +1,8 @@
 {
-  "version": "4.204.0",
+  "version": "4.205.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.204.0.zip",
-  "sha256": "bc98d17af57bd8d12f8e331b4461f2e5c1c247d44969678c3229770de7c46ade",
-  "notes": "Windows: o layout ajusta-se ao tamanho da janela e as janelas abrem como pop-up",
-  "date": "2026-12-10T14:11:12.568Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.205.0.zip",
+  "sha256": "7b945bbaecb56d6ebb9c0f1944eb3cc84ac40d9fdcf6b8a9c8f8d7044ebe7e22",
+  "notes": "Windows: barra de cima só com botões da janela, pesquisa na página, carrinho mostra a Conta, cartões com preço à direita (50 MT)",
+  "date": "2026-12-10T16:33:54.193Z"
 }
