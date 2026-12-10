@@ -1,8 +1,8 @@
 {
-  "version": "4.202.0",
+  "version": "4.203.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.202.0.zip",
-  "sha256": "fa3dac1cabaa90da15e58dbd16677095e9dc2fe9c5d63a526a2017b0a6578bf1",
-  "notes": "Arquivar passa a Adiar; tempos empilhados na coluna do Adiar, com Outro (+/−) na mesma coluna",
-  "date": "2026-12-10T06:38:32.196Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.203.0.zip",
+  "sha256": "1583a473b2995e9dae3ed7281a5e589a742d73875733ba80e05b03061f8495b6",
+  "notes": "Ícone de arquivo sem número: só um pontinho quando algo sai da lista",
+  "date": "2026-12-10T07:55:50.035Z"
 }
