@@ -1,8 +1,8 @@
 {
-  "version": "4.210.0",
+  "version": "4.211.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.210.0.zip",
-  "sha256": "0712dc84a6fd523f768b4995e46aa1f8e4a23d10180c519606a62c7b246ed977",
-  "notes": "O número do botão Alertas passa a ser o dos botões Chat e Alertas, e sai quando se vê tudo",
-  "date": "2026-12-10T18:07:27.511Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.211.0.zip",
+  "sha256": "80fd9c64334c87612e8517800beb1caa49e254e8bc2f37bdce3a93394cfadf15",
+  "notes": "Cartões de Vender: MZN passa a aparecer como MT",
+  "date": "2026-12-10T19:02:29.520Z"
 }
