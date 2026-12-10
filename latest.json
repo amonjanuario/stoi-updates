@@ -1,8 +1,8 @@
 {
-  "version": "4.207.0",
+  "version": "4.208.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.207.0.zip",
-  "sha256": "5f615362e0aa3674956e0b03e63429c3915812427b05b35eef6988f8e3cc6917",
-  "notes": "Chat: conversa da equipa com ícone de grupo em azul",
-  "date": "2026-12-10T17:06:36.187Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.208.0.zip",
+  "sha256": "05fc11b40b3a196ad3bc50b66191944712541085999d3bd0757796d3f3ea80fc",
+  "notes": "Vender no telemóvel: cartões como no Windows, com o preço grande à direita (50 MT)",
+  "date": "2026-12-10T17:31:05.678Z"
 }
