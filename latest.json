@@ -1,8 +1,8 @@
 {
-  "version": "4.209.0",
+  "version": "4.210.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.209.0.zip",
-  "sha256": "5a9ece004c001ee29c422cc9d6f31b4bc589922afe89bd7e050b0f7b4c9517d2",
-  "notes": "Vender no telemóvel: ícone, nome e preço maiores nos cartões",
-  "date": "2026-12-10T17:45:19.273Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.210.0.zip",
+  "sha256": "0712dc84a6fd523f768b4995e46aa1f8e4a23d10180c519606a62c7b246ed977",
+  "notes": "O número do botão Alertas passa a ser o dos botões Chat e Alertas, e sai quando se vê tudo",
+  "date": "2026-12-10T18:07:27.511Z"
 }
