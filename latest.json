@@ -1,8 +1,8 @@
 {
-  "version": "4.205.0",
+  "version": "4.206.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.205.0.zip",
-  "sha256": "7b945bbaecb56d6ebb9c0f1944eb3cc84ac40d9fdcf6b8a9c8f8d7044ebe7e22",
-  "notes": "Windows: barra de cima só com botões da janela, pesquisa na página, carrinho mostra a Conta, cartões com preço à direita (50 MT)",
-  "date": "2026-12-10T16:33:54.193Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.206.0.zip",
+  "sha256": "9dad8bdb79d86298cfccacdb6b77145be260d289590239c1fbc1fff9118df835",
+  "notes": "Chat no telemóvel: sem círculos, botão + para nova conversa, círculo da loja no cabeçalho",
+  "date": "2026-12-10T17:00:01.177Z"
 }
