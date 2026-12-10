@@ -1,8 +1,8 @@
 {
-  "version": "4.201.0",
+  "version": "4.202.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.201.0.zip",
-  "sha256": "c5bfc5fc47265b04becadcdb39f9a54132ce4a21895dfefe3936d858753a64fc",
-  "notes": "Arquivados: escolher várias categorias ao mesmo tempo",
-  "date": "2026-12-10T03:41:10.030Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.202.0.zip",
+  "sha256": "fa3dac1cabaa90da15e58dbd16677095e9dc2fe9c5d63a526a2017b0a6578bf1",
+  "notes": "Arquivar passa a Adiar; tempos empilhados na coluna do Adiar, com Outro (+/−) na mesma coluna",
+  "date": "2026-12-10T06:38:32.196Z"
 }
