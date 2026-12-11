@@ -1,8 +1,8 @@
 {
-  "version": "4.211.0",
+  "version": "4.212.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.211.0.zip",
-  "sha256": "80fd9c64334c87612e8517800beb1caa49e254e8bc2f37bdce3a93394cfadf15",
-  "notes": "Cartões de Vender: MZN passa a aparecer como MT",
-  "date": "2026-12-10T19:02:29.520Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.212.0.zip",
+  "sha256": "d1d6dca4e438cc9d932b095e2886f6a11550cfc2ca412bea60eabc274a954cc7",
+  "notes": "Relatório no telemóvel em listas (R2): resumo em linhas, barras em vez de roscas, valores em MT e o último quadro visível acima do menu",
+  "date": "2026-12-11T03:13:04.207Z"
 }
