@@ -1,8 +1,8 @@
 {
-  "version": "4.214.0",
+  "version": "4.215.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.214.0.zip",
-  "sha256": "a06deca5a69902eed21fda6462d0e87f10d2968b0471d9ee7416963ca2d3ac72",
-  "notes": "Vender: categoria numa pílula por baixo do stock e nomes sem parênteses; lâminas com ponto castanho nas outras páginas",
-  "date": "2026-12-11T07:14:24.708Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.215.0.zip",
+  "sha256": "a2e6c77c890ef228ae2f8aefe0cbf7879af841460d268756ad6cb46f7b01558d",
+  "notes": "Vender: etiquetas do stock e da categoria mais pequenas (P3)",
+  "date": "2026-12-11T07:57:44.725Z"
 }
