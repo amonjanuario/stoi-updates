@@ -1,8 +1,8 @@
 {
-  "version": "4.215.0",
+  "version": "4.216.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.215.0.zip",
-  "sha256": "a2e6c77c890ef228ae2f8aefe0cbf7879af841460d268756ad6cb46f7b01558d",
-  "notes": "Vender: etiquetas do stock e da categoria mais pequenas (P3)",
-  "date": "2026-12-11T07:57:44.725Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.216.0.zip",
+  "sha256": "218ee78b7136d98e46801fcfdf2e1875f2b56b1bda71f6cc1bd024f6d92bf8f0",
+  "notes": "Mensagens claras quando o login com Google falha; Windows: janela do Google passa a abrir",
+  "date": "2026-12-11T14:22:16.199Z"
 }
