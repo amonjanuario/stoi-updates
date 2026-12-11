@@ -1,8 +1,8 @@
 {
-  "version": "4.213.0",
+  "version": "4.214.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.213.0.zip",
-  "sha256": "633b1ec4e3559934fe66c107992a8eacff42065983d7730c4c7c5e14eae25aa0",
-  "notes": "Cartões de Vender no telemóvel: parte de baixo em caramelo com o preço branco",
-  "date": "2026-12-11T05:11:08.535Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.214.0.zip",
+  "sha256": "a06deca5a69902eed21fda6462d0e87f10d2968b0471d9ee7416963ca2d3ac72",
+  "notes": "Vender: categoria numa pílula por baixo do stock e nomes sem parênteses; lâminas com ponto castanho nas outras páginas",
+  "date": "2026-12-11T07:14:24.708Z"
 }
