@@ -1,8 +1,8 @@
 {
-  "version": "4.212.0",
+  "version": "4.213.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.212.0.zip",
-  "sha256": "d1d6dca4e438cc9d932b095e2886f6a11550cfc2ca412bea60eabc274a954cc7",
-  "notes": "Relatório no telemóvel em listas (R2): resumo em linhas, barras em vez de roscas, valores em MT e o último quadro visível acima do menu",
-  "date": "2026-12-11T03:13:04.207Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.213.0.zip",
+  "sha256": "633b1ec4e3559934fe66c107992a8eacff42065983d7730c4c7c5e14eae25aa0",
+  "notes": "Cartões de Vender no telemóvel: parte de baixo em caramelo com o preço branco",
+  "date": "2026-12-11T05:11:08.535Z"
 }
