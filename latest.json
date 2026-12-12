@@ -1,8 +1,8 @@
 {
-  "version": "4.217.0",
+  "version": "4.218.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.217.0.zip",
-  "sha256": "81d162de2234f2800153ae5f59c5e9782c53ac3feddc2ee7b7d555700b2b6ff8",
-  "notes": "Alertas: os números contam só o que está na lista (sem número com a página vazia)",
-  "date": "2026-12-12T07:00:35.441Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.218.0.zip",
+  "sha256": "d23c28c54e3ca3796d8c6e3f939b0f6d435a04b87849669a7b4538fa015d2d1f",
+  "notes": "Windows: seta para voltar na conversa (e Esc), sem Sair no menu, olho para tamanho e o que mostrar nos cartões; cartões castanhos como no telemóvel",
+  "date": "2026-12-12T09:22:39.112Z"
 }
