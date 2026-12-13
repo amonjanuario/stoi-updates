@@ -1,8 +1,8 @@
 {
-  "version": "4.218.0",
+  "version": "4.219.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.218.0.zip",
-  "sha256": "d23c28c54e3ca3796d8c6e3f939b0f6d435a04b87849669a7b4538fa015d2d1f",
-  "notes": "Windows: seta para voltar na conversa (e Esc), sem Sair no menu, olho para tamanho e o que mostrar nos cartões; cartões castanhos como no telemóvel",
-  "date": "2026-12-12T09:22:39.112Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.219.0.zip",
+  "sha256": "d9079a43af27ba7b95e0d3e3b85bc240eb51281442ad9105ce0ad59642733b03",
+  "notes": "Windows: os dados já não se perdem ao fechar a app\nWindows: atualizações sozinhas, como no telemóvel",
+  "date": "2026-12-13T15:26:51.377Z"
 }
