@@ -1,8 +1,8 @@
 {
-  "version": "4.219.0",
+  "version": "4.220.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.219.0.zip",
-  "sha256": "d9079a43af27ba7b95e0d3e3b85bc240eb51281442ad9105ce0ad59642733b03",
-  "notes": "Windows: os dados já não se perdem ao fechar a app\nWindows: atualizações sozinhas, como no telemóvel",
-  "date": "2026-12-13T15:26:51.377Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.220.0.zip",
+  "sha256": "02d322112d6ff8d86146c134b13de1a6324def3c5da26b9333204597debab1c2",
+  "notes": "Windows: separadores em cima (+, Ctrl+T); clique direito abre a página noutra janela\nWindows: o que muda numa janela aparece logo na outra\nWindows: preços já não ficam cortados com a janela estreita",
+  "date": "2026-12-13T16:55:51.046Z"
 }
