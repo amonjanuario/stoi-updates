@@ -1,8 +1,8 @@
 {
-  "version": "4.225.0",
+  "version": "4.226.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.225.0.zip",
-  "sha256": "f0ed812800d32efee65bdc8b0471bc96dbcd2b7e21c5df7ff49adff30dbd68af",
-  "notes": "Windows: Mensagens com as conversas, a conversa e os membros lado a lado\nWindows: Relatórios em tabela com gráfico e Funcionários com as permissões ao lado\nWindows: Ficheiro ocupa a janela, com as Opções em formulário (OK, Cancelar, Aplicar)",
-  "date": "2026-12-14T14:40:02.412Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.226.0.zip",
+  "sha256": "8177a956cf9a7eeb798fb64ba05679dddb594e13cd8f413aeb3ebf31719636aa",
+  "notes": "Janelas no modo Windows: título com ×, botões Cancelar e Guardar à direita\nPagamento mais pequeno: formas de pagamento numa lista à esquerda\nEcrã de entrada novo e avisos em baixo à direita",
+  "date": "2026-12-14T15:15:40.793Z"
 }
