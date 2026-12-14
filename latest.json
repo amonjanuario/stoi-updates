@@ -1,8 +1,8 @@
 {
-  "version": "4.224.0",
+  "version": "4.225.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.224.0.zip",
-  "sha256": "b68fe61238aa876a87475bb65e7ace1a96dbe309b400e5c83bd19f64a1e452be",
-  "notes": "Windows: Recibos, Caixa, Produtos, Stock, Categorias e Clientes em tabela com painel à direita\nWindows: Contagem com a coluna Contado editável, Balanço (tabela e conta lado a lado) e Fecho com o fornecedor\nWindows: a janela já não desliza por baixo das barras",
-  "date": "2026-12-14T13:25:51.027Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.225.0.zip",
+  "sha256": "f0ed812800d32efee65bdc8b0471bc96dbcd2b7e21c5df7ff49adff30dbd68af",
+  "notes": "Windows: Mensagens com as conversas, a conversa e os membros lado a lado\nWindows: Relatórios em tabela com gráfico e Funcionários com as permissões ao lado\nWindows: Ficheiro ocupa a janela, com as Opções em formulário (OK, Cancelar, Aplicar)",
+  "date": "2026-12-14T14:40:02.412Z"
 }
