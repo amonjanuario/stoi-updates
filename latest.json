@@ -1,8 +1,8 @@
 {
-  "version": "4.227.0",
+  "version": "4.228.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.227.0.zip",
-  "sha256": "c736dfa4545627b4a0f0f6a203a3a71194bbbe6403e192eb09c0cdd4c2e404cc",
-  "notes": "Janelas mais pequenas no modo Windows\nProduto: campos em 3 colunas",
-  "date": "2026-12-14T15:26:40.752Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.228.0.zip",
+  "sha256": "7d8e529dff5c0e50a1e8bffa037d27171270d82ddd0166dfe5f4ffbcd9926057",
+  "notes": "Ecrã de entrada volta a ser como era",
+  "date": "2026-12-14T18:26:45.473Z"
 }
