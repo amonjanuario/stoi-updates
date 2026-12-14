@@ -1,8 +1,8 @@
 {
-  "version": "4.221.0",
+  "version": "4.222.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.221.0.zip",
-  "sha256": "05ee8a84f2b25668b3ca8b8592692535aeb46aac0fd676e6b31499023b0fe1de",
-  "notes": "Ícone novo: balão de conversa com ✔ (preto no modo claro, branco no escuro)\nNotificações e ícone do telemóvel com o desenho novo (precisa da APK nova)\nÍcone novo no Windows (precisa do stoi.exe novo)",
-  "date": "2026-12-14T04:26:07.674Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.222.0.zip",
+  "sha256": "d3503ced64802a0d893717bbe62e8c373e6373cd103502395bee8d41be69e49a",
+  "notes": "Ícone novo: calculadora com ✔ verde (escura no modo claro, clara no modo escuro)\nTelemóvel: ícone, ecrã de arranque e notificações com o desenho novo (precisa da APK nova)\nWindows: ícone novo em fundo verde (precisa do stoi.exe novo)",
+  "date": "2026-12-14T04:59:06.055Z"
 }
