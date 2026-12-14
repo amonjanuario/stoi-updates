@@ -1,8 +1,8 @@
 {
-  "version": "4.220.0",
+  "version": "4.221.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.220.0.zip",
-  "sha256": "02d322112d6ff8d86146c134b13de1a6324def3c5da26b9333204597debab1c2",
-  "notes": "Windows: separadores em cima (+, Ctrl+T); clique direito abre a página noutra janela\nWindows: o que muda numa janela aparece logo na outra\nWindows: preços já não ficam cortados com a janela estreita",
-  "date": "2026-12-13T16:55:51.046Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.221.0.zip",
+  "sha256": "05ee8a84f2b25668b3ca8b8592692535aeb46aac0fd676e6b31499023b0fe1de",
+  "notes": "Ícone novo: balão de conversa com ✔ (preto no modo claro, branco no escuro)\nNotificações e ícone do telemóvel com o desenho novo (precisa da APK nova)\nÍcone novo no Windows (precisa do stoi.exe novo)",
+  "date": "2026-12-14T04:26:07.674Z"
 }
