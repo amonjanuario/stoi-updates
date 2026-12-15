@@ -1,8 +1,8 @@
 {
-  "version": "4.228.0",
+  "version": "4.229.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.228.0.zip",
-  "sha256": "7d8e529dff5c0e50a1e8bffa037d27171270d82ddd0166dfe5f4ffbcd9926057",
-  "notes": "Ecrã de entrada volta a ser como era",
-  "date": "2026-12-14T18:26:45.473Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.229.0.zip",
+  "sha256": "b5a6ed5690cf18213475892b24db7c4d03902a60de7118a269addf594f40f80c",
+  "notes": "Ícone transparente: preto em fundo claro, branco em fundo escuro",
+  "date": "2026-12-15T10:51:22.325Z"
 }
