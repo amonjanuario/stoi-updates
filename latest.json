@@ -1,8 +1,8 @@
 {
-  "version": "4.229.0",
+  "version": "4.230.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.229.0.zip",
-  "sha256": "b5a6ed5690cf18213475892b24db7c4d03902a60de7118a269addf594f40f80c",
-  "notes": "Ícone transparente: preto em fundo claro, branco em fundo escuro",
-  "date": "2026-12-15T10:51:22.325Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.230.0.zip",
+  "sha256": "b9d86b120e216b6ee7a9f8b792a3735fb22d041e708591168d4e695bfa280ba5",
+  "notes": "Ícone do Android: fundo branco de dia e preto à noite",
+  "date": "2026-12-15T11:03:03.861Z"
 }
