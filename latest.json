@@ -1,8 +1,8 @@
 {
-  "version": "4.232.0",
+  "version": "4.233.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.232.0.zip",
-  "sha256": "94ad2ebb5d53698759f6484d6beef159c3a9595bd8924c9529ab4c3cfd1c3989",
-  "notes": "Avatares no chat: cada pessoa escolhe o seu, vestido conforme a função\nO avatar aparece nas conversas, no grupo e nas chamadas",
-  "date": "2026-12-16T05:29:26.671Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.233.0.zip",
+  "sha256": "44696c3bc318bacd5046900a16ef1863dd10bfb9a880d5f80db8cadef0349fef",
+  "notes": "Datas de entrada: calendário da app com um pontinho nos dias com entradas\nChamada não disponível: a barra do Ligar de novo agora esvazia para a esquerda",
+  "date": "2026-12-16T09:41:42.353Z"
 }
