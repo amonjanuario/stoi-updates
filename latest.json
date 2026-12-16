@@ -1,8 +1,8 @@
 {
-  "version": "4.236.0",
+  "version": "4.237.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.236.0.zip",
-  "sha256": "866830f0725f0ecd16ed49ac1e5b058172ec59e828da587b75c8aeca5cf75bc8",
-  "notes": "Balanço: produtos que chegaram depois da contagem inicial começam em 0 e entram no balanço\nBalanço: nova linha Caixas abertas, para a conta fechar como no caderno",
-  "date": "2026-12-16T15:05:55.197Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.237.0.zip",
+  "sha256": "3ed43a16bb33f3ff82b5e5504dc5aead00de0c2dcd24c67335f40c590408ac98",
+  "notes": "Balanço: sem a linha Caixas abertas; Saídas = Total disponível − Stock final, como no caderno",
+  "date": "2026-12-16T15:14:06.220Z"
 }
