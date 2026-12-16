@@ -1,8 +1,8 @@
 {
-  "version": "4.233.0",
+  "version": "4.234.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.233.0.zip",
-  "sha256": "44696c3bc318bacd5046900a16ef1863dd10bfb9a880d5f80db8cadef0349fef",
-  "notes": "Datas de entrada: calendário da app com um pontinho nos dias com entradas\nChamada não disponível: a barra do Ligar de novo agora esvazia para a esquerda",
-  "date": "2026-12-16T09:41:42.353Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.234.0.zip",
+  "sha256": "4a2d294afe2fb1617cc439cfe9a0a88b4e38c32556acdb670d80fc631d11e76d",
+  "notes": "Balanço: lâminas ligadas ao contrário já não aparecem na coluna Caixas\nBalanço: cada produto na coluna certa (Lâminas / Caixas)",
+  "date": "2026-12-16T10:25:50.456Z"
 }
