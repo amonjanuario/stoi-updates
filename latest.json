@@ -1,8 +1,8 @@
 {
-  "version": "4.231.0",
+  "version": "4.232.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.231.0.zip",
-  "sha256": "d132da2fbf14da278ed0bcdddd67c0fb02dcd0d31d0df4f84934e83af0b483bf",
-  "notes": "Chamadas de voz no chat: botão de ligar nas conversas privadas, no Android e no Windows\nSe a pessoa não tiver o Stoi aberto, em 5 s aparece Não está disponível agora, com mensagem de voz, escrever ou avisar quando ficar online",
-  "date": "2026-12-16T05:02:04.528Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.232.0.zip",
+  "sha256": "94ad2ebb5d53698759f6484d6beef159c3a9595bd8924c9529ab4c3cfd1c3989",
+  "notes": "Avatares no chat: cada pessoa escolhe o seu, vestido conforme a função\nO avatar aparece nas conversas, no grupo e nas chamadas",
+  "date": "2026-12-16T05:29:26.671Z"
 }
