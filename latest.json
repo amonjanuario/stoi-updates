@@ -1,8 +1,8 @@
 {
-  "version": "4.235.0",
+  "version": "4.236.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.235.0.zip",
-  "sha256": "8dd0173fa325b78184cf2344f7e2720fd3ba241d8a4ebc78fcb6d2e49ae924a2",
-  "notes": "Balanço: tocar nas linhas volta a abrir as tabelas\nFecho volta a funcionar\nContagem: usar um balanço guardado como base abre a janela certa",
-  "date": "2026-12-16T10:34:52.945Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.236.0.zip",
+  "sha256": "866830f0725f0ecd16ed49ac1e5b058172ec59e828da587b75c8aeca5cf75bc8",
+  "notes": "Balanço: produtos que chegaram depois da contagem inicial começam em 0 e entram no balanço\nBalanço: nova linha Caixas abertas, para a conta fechar como no caderno",
+  "date": "2026-12-16T15:05:55.197Z"
 }
