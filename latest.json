@@ -1,8 +1,8 @@
 {
-  "version": "4.237.0",
+  "version": "4.238.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.237.0.zip",
-  "sha256": "3ed43a16bb33f3ff82b5e5504dc5aead00de0c2dcd24c67335f40c590408ac98",
-  "notes": "Balanço: sem a linha Caixas abertas; Saídas = Total disponível − Stock final, como no caderno",
-  "date": "2026-12-16T15:14:06.220Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.238.0.zip",
+  "sha256": "a159c927ae3e8c74026d3b599578f88b9d4d4108a3b3a5e5ea62f1ddfa1637ab",
+  "notes": "Mostrar ecrã durante a chamada: escolha a página e a outra pessoa vê-a na app dela\nCaneta para circular dados ou tocar para apontar; as marcas caem na mesma linha no Windows e no telemóvel",
+  "date": "2026-12-16T18:24:44.097Z"
 }
