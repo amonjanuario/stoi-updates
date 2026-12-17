@@ -1,8 +1,8 @@
 {
-  "version": "4.239.0",
+  "version": "4.240.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.239.0.zip",
-  "sha256": "1d77a902ef4d9a58d60a76d65db0480d00a6e580cc765cec183bc3d21cfe4e2d",
-  "notes": "Vídeo chamada: ligue a câmara durante a chamada; o outro escolhe Ver vídeo ou Só voz\nModos Pessoa, Lado a lado e Produto (câmara de trás, marcar e foto para o chat); os botões somem e voltam com um toque\nQualidade do vídeo (Poupança, Normal, Boa) com os megas gastos na chamada",
-  "date": "2026-12-17T06:17:02.310Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.240.0.zip",
+  "sha256": "51c07811d20642e506e445a60df40351fcd1b24c64ad91892d0afa842379007a",
+  "notes": "Vídeo: qualidade automática e avisos de rede fraca, bateria e ligação\nTrocar abre uma gaveta com Marcar e Foto; novo ícone de marcador",
+  "date": "2026-12-17T12:22:59.398Z"
 }
