@@ -1,8 +1,8 @@
 {
-  "version": "4.238.0",
+  "version": "4.239.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.238.0.zip",
-  "sha256": "a159c927ae3e8c74026d3b599578f88b9d4d4108a3b3a5e5ea62f1ddfa1637ab",
-  "notes": "Mostrar ecrã durante a chamada: escolha a página e a outra pessoa vê-a na app dela\nCaneta para circular dados ou tocar para apontar; as marcas caem na mesma linha no Windows e no telemóvel",
-  "date": "2026-12-16T18:24:44.097Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.239.0.zip",
+  "sha256": "1d77a902ef4d9a58d60a76d65db0480d00a6e580cc765cec183bc3d21cfe4e2d",
+  "notes": "Vídeo chamada: ligue a câmara durante a chamada; o outro escolhe Ver vídeo ou Só voz\nModos Pessoa, Lado a lado e Produto (câmara de trás, marcar e foto para o chat); os botões somem e voltam com um toque\nQualidade do vídeo (Poupança, Normal, Boa) com os megas gastos na chamada",
+  "date": "2026-12-17T06:17:02.310Z"
 }
