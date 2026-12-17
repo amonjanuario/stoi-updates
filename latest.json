@@ -1,8 +1,8 @@
 {
-  "version": "4.241.0",
+  "version": "4.242.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.241.0.zip",
-  "sha256": "02c6c100978ce854197db64cb6bddfa00b1f38afcc5019f276c07d7ef53bcb29",
-  "notes": "Videochamada: Vista e Qualidade juntas num só botão de ajustes, com separadores\nQualidade em cartões com câmara e resolução (Auto, 240p, 360p, 480p)\nCorrigido: o aviso «À espera que aceite o vídeo» já não fica depois de aceitar",
-  "date": "2026-12-17T15:07:35.892Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.242.0.zip",
+  "sha256": "22bcb0117379d2285a3cebe28aa0e6f540d632b929f3b1ec24a77520d4cb43e0",
+  "notes": "Entrada de stock em lista: vários produtos de uma vez, com pesquisa e um só Guardar\nNo pedido: botão Chegou · dar entrada, com os produtos pedidos já na lista",
+  "date": "2026-12-17T17:46:13.821Z"
 }
