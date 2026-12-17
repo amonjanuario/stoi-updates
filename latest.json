@@ -1,8 +1,8 @@
 {
-  "version": "4.240.0",
+  "version": "4.241.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.240.0.zip",
-  "sha256": "51c07811d20642e506e445a60df40351fcd1b24c64ad91892d0afa842379007a",
-  "notes": "Vídeo: qualidade automática e avisos de rede fraca, bateria e ligação\nTrocar abre uma gaveta com Marcar e Foto; novo ícone de marcador",
-  "date": "2026-12-17T12:22:59.398Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.241.0.zip",
+  "sha256": "02c6c100978ce854197db64cb6bddfa00b1f38afcc5019f276c07d7ef53bcb29",
+  "notes": "Videochamada: Vista e Qualidade juntas num só botão de ajustes, com separadores\nQualidade em cartões com câmara e resolução (Auto, 240p, 360p, 480p)\nCorrigido: o aviso «À espera que aceite o vídeo» já não fica depois de aceitar",
+  "date": "2026-12-17T15:07:35.892Z"
 }
