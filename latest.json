@@ -1,8 +1,8 @@
 {
-  "version": "4.250.0",
+  "version": "4.251.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.250.0.zip",
-  "sha256": "1e04d1881f6ee0c3108370a221d6879b6a2c166df14b78b3e653e64d34d76c9c",
-  "notes": "Fecho: o cartão Saídas mostra o mesmo valor do Balanço\nToque no ⓘ dos cartões Saídas e Total a entregar para ver a conta",
-  "date": "2026-12-18T09:59:12.965Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.251.0.zip",
+  "sha256": "02e9dc110f8761f2a760541ce427c25717f63bc245d87129b6b15d50306081a9",
+  "notes": "Fecho: Saídas igual ao Balanço da Contagem (entre as duas contagens)\nⓘ mais pequeno e títulos dos cartões alinhados",
+  "date": "2026-12-18T10:09:12.230Z"
 }
