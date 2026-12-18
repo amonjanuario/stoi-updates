@@ -1,8 +1,8 @@
 {
-  "version": "4.243.0",
+  "version": "4.244.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.243.0.zip",
-  "sha256": "227dc58eed4c7889f18d050765ff7e74fbb13b4494a9b6e1935f58146c47f8d4",
-  "notes": "Contagem: começa logo e o Enter passa ao produto seguinte\nTirar da contagem já não estraga o Balanço seguinte\nBalanço: contar ali mesmo os produtos que ficaram por contar",
-  "date": "2026-12-18T03:18:50.093Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.244.0.zip",
+  "sha256": "715e7f7ecdf054f219dd05bebd659cce78944c5b0d45236ec02c99c87f5427d9",
+  "notes": "Contagem: tocar no nome do produto abre do lado Atualizar e Tirar",
+  "date": "2026-12-18T03:40:11.569Z"
 }
