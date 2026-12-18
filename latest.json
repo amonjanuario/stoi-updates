@@ -1,8 +1,8 @@
 {
-  "version": "4.244.0",
+  "version": "4.245.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.244.0.zip",
-  "sha256": "715e7f7ecdf054f219dd05bebd659cce78944c5b0d45236ec02c99c87f5427d9",
-  "notes": "Contagem: tocar no nome do produto abre do lado Atualizar e Tirar",
-  "date": "2026-12-18T03:40:11.569Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.245.0.zip",
+  "sha256": "fb58a182276cd65c6c99aeba5f8656c40de45207685f8d39143475a18463ebc9",
+  "notes": "Windows: aviso a piscar na barra de baixo quando há versão nova, com Reiniciar",
+  "date": "2026-12-18T03:51:31.726Z"
 }
