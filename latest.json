@@ -1,8 +1,8 @@
 {
-  "version": "4.242.0",
+  "version": "4.243.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.242.0.zip",
-  "sha256": "22bcb0117379d2285a3cebe28aa0e6f540d632b929f3b1ec24a77520d4cb43e0",
-  "notes": "Entrada de stock em lista: vários produtos de uma vez, com pesquisa e um só Guardar\nNo pedido: botão Chegou · dar entrada, com os produtos pedidos já na lista",
-  "date": "2026-12-17T17:46:13.821Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.243.0.zip",
+  "sha256": "227dc58eed4c7889f18d050765ff7e74fbb13b4494a9b6e1935f58146c47f8d4",
+  "notes": "Contagem: começa logo e o Enter passa ao produto seguinte\nTirar da contagem já não estraga o Balanço seguinte\nBalanço: contar ali mesmo os produtos que ficaram por contar",
+  "date": "2026-12-18T03:18:50.093Z"
 }
