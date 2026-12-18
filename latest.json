@@ -1,8 +1,8 @@
 {
-  "version": "4.245.0",
+  "version": "4.246.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.245.0.zip",
-  "sha256": "fb58a182276cd65c6c99aeba5f8656c40de45207685f8d39143475a18463ebc9",
-  "notes": "Windows: aviso a piscar na barra de baixo quando há versão nova, com Reiniciar",
-  "date": "2026-12-18T03:51:31.726Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.246.0.zip",
+  "sha256": "c7dc96503cc42f029f89277fe75b2e62770816f1754c0395af83c6afd7ac884d",
+  "notes": "Novo ícone: bolsa com S\nA app passa a chamar-se Stoi 360",
+  "date": "2026-12-18T05:24:01.221Z"
 }
