@@ -1,8 +1,8 @@
 {
-  "version": "4.248.0",
+  "version": "4.249.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.248.0.zip",
-  "sha256": "c216c51cc3d2cda166216983589990ef00dc410a500148d966306768acbebc7c",
-  "notes": "Fecho: o cartão Saídas mostra todas as saídas (igual ao Valor das saídas)\nA barra divide em sem registo, vendido no POS e transferido",
-  "date": "2026-12-18T08:04:21.549Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.249.0.zip",
+  "sha256": "18469953eb037e3810205b682552a975136761a4a105110c8b4c4170676e499b",
+  "notes": "Confirmar fecho: escreva o dinheiro entregue (Físico, e-Mola, M-Pesa) e veja se bate certo\nCaixa: Fechos anteriores mostra os fechos com o valor entregue; turnos vazios ficam escondidos",
+  "date": "2026-12-18T09:06:02.002Z"
 }
