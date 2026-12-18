@@ -1,8 +1,8 @@
 {
-  "version": "4.251.0",
+  "version": "4.252.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.251.0.zip",
-  "sha256": "02e9dc110f8761f2a760541ce427c25717f63bc245d87129b6b15d50306081a9",
-  "notes": "Fecho: Saídas igual ao Balanço da Contagem (entre as duas contagens)\nⓘ mais pequeno e títulos dos cartões alinhados",
-  "date": "2026-12-18T10:09:12.230Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.252.0.zip",
+  "sha256": "49cb2ddbb0ff489ffaa95e97307076f573bc3490ea934ac232bca428ae03d874",
+  "notes": "Fecho: Saídas mostra só as categorias com saídas e uma linha de acerto (ex.: lâminas das caixas abertas)\nA conta do ⓘ abre logo por baixo do cartão tocado",
+  "date": "2026-12-18T10:25:50.964Z"
 }
