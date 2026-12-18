@@ -1,8 +1,8 @@
 {
-  "version": "4.249.0",
+  "version": "4.250.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.249.0.zip",
-  "sha256": "18469953eb037e3810205b682552a975136761a4a105110c8b4c4170676e499b",
-  "notes": "Confirmar fecho: escreva o dinheiro entregue (Físico, e-Mola, M-Pesa) e veja se bate certo\nCaixa: Fechos anteriores mostra os fechos com o valor entregue; turnos vazios ficam escondidos",
-  "date": "2026-12-18T09:06:02.002Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.250.0.zip",
+  "sha256": "1e04d1881f6ee0c3108370a221d6879b6a2c166df14b78b3e653e64d34d76c9c",
+  "notes": "Fecho: o cartão Saídas mostra o mesmo valor do Balanço\nToque no ⓘ dos cartões Saídas e Total a entregar para ver a conta",
+  "date": "2026-12-18T09:59:12.965Z"
 }
