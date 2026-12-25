@@ -1,8 +1,8 @@
 {
-  "version": "4.253.0",
+  "version": "4.254.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.253.0.zip",
-  "sha256": "748d8cfc4e1a28dda5a87eede609b49d26014ba3f202985b32b10a0f50abd4d9",
-  "notes": "Stock: no filtro das datas, escolha Cada entrada para ver cada entrada com a sua data\nFecho entre contagens: já pode guardar mesmo com uma contagem nova em curso",
-  "date": "2026-12-22T16:25:02.513Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.254.0.zip",
+  "sha256": "b4215068c6a379ff50246f9969892eebd214c655648fb1411d791a2d63acdeda",
+  "notes": "Chat: 42 emojis animados. Sozinhos na mensagem aparecem grandes, com gestos e expressões\nNovo botão ☺ no campo de escrever, com todos os emojis",
+  "date": "2026-12-25T13:42:47.536Z"
 }
