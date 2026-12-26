@@ -1,8 +1,8 @@
 {
-  "version": "4.255.0",
+  "version": "4.256.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.255.0.zip",
-  "sha256": "2fc7a64baa30d4edc0c6ab630b84b452428b71a1296bf99829860d7491ecf366",
-  "notes": "Chat: tocar no nome ou na foto abre o perfil da pessoa, com fotos, documentos, tabelas e chamadas\nA cor da bola de cada pessoa é agora a mesma em todo o chat",
-  "date": "2026-12-26T18:53:57.033Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.256.0.zip",
+  "sha256": "e6b867d5c80a222e733570c3c8895ba51800cd005f32a9089787d1330e2fd31e",
+  "notes": "Chat: o menu do perfil tem agora ações da pessoa: favoritos, silenciar, bloquear, grupo da loja e admin\nAo bloquear, Você deixa de receber as mensagens privadas e as chamadas dessa pessoa; desbloqueia-se na própria conversa\nO cargo aparece certo no chat, em vez de Personalizar",
+  "date": "2026-12-26T20:26:04.039Z"
 }
