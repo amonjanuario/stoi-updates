@@ -1,8 +1,8 @@
 {
-  "version": "4.254.0",
+  "version": "4.255.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.254.0.zip",
-  "sha256": "b4215068c6a379ff50246f9969892eebd214c655648fb1411d791a2d63acdeda",
-  "notes": "Chat: 42 emojis animados. Sozinhos na mensagem aparecem grandes, com gestos e expressões\nNovo botão ☺ no campo de escrever, com todos os emojis",
-  "date": "2026-12-25T13:42:47.536Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.255.0.zip",
+  "sha256": "2fc7a64baa30d4edc0c6ab630b84b452428b71a1296bf99829860d7491ecf366",
+  "notes": "Chat: tocar no nome ou na foto abre o perfil da pessoa, com fotos, documentos, tabelas e chamadas\nA cor da bola de cada pessoa é agora a mesma em todo o chat",
+  "date": "2026-12-26T18:53:57.033Z"
 }
