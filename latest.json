@@ -1,8 +1,8 @@
 {
-  "version": "4.256.0",
+  "version": "4.256.1",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.256.0.zip",
-  "sha256": "e6b867d5c80a222e733570c3c8895ba51800cd005f32a9089787d1330e2fd31e",
-  "notes": "Chat: o menu do perfil tem agora ações da pessoa: favoritos, silenciar, bloquear, grupo da loja e admin\nAo bloquear, Você deixa de receber as mensagens privadas e as chamadas dessa pessoa; desbloqueia-se na própria conversa\nO cargo aparece certo no chat, em vez de Personalizar",
-  "date": "2026-12-26T20:26:04.039Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.256.1.zip",
+  "sha256": "932dfa2df26b220cc8e7fbf4fb6a1712819df9e7ea0bfb21d89c1fe3494abc37",
+  "notes": "As fotos partilhadas ou guardadas ficam muito mais nítidas, no telemóvel e no computador\nListas compridas vão em colunas lado a lado, numa só foto, com o Total no fim\nA foto das Entradas mostra as mesmas linhas e o mesmo Total que o ecrã",
+  "date": "2026-12-27T15:23:20.901Z"
 }
