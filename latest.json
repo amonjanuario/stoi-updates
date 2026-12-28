@@ -1,8 +1,8 @@
 {
-  "version": "4.256.1",
+  "version": "4.257.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.256.1.zip",
-  "sha256": "932dfa2df26b220cc8e7fbf4fb6a1712819df9e7ea0bfb21d89c1fe3494abc37",
-  "notes": "As fotos partilhadas ou guardadas ficam muito mais nítidas, no telemóvel e no computador\nListas compridas vão em colunas lado a lado, numa só foto, com o Total no fim\nA foto das Entradas mostra as mesmas linhas e o mesmo Total que o ecrã",
-  "date": "2026-12-27T15:23:20.901Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.257.0.zip",
+  "sha256": "19cae3fabd05ca0ce24b4db4ea4de9079ca4e4f29ec135b93f52a2d552521d73",
+  "notes": "No balanço, cada entrada conta ao seu próprio preço. Toque no preço de uma entrada para o corrigir.\nCorrigir uma entrada: o preço que escreve fica mesmo guardado como preço.\nChamadas em grupo até 15 pessoas, com controlo dos microfones, da câmara e do ecrã, e opção para poupar megas.\nPágina do grupo renovada, com as mensagens fixadas.",
+  "date": "2026-12-28T10:47:15.375Z"
 }
