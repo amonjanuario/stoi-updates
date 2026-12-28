@@ -1,8 +1,8 @@
 {
-  "version": "4.257.0",
+  "version": "4.257.1",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.257.0.zip",
-  "sha256": "19cae3fabd05ca0ce24b4db4ea4de9079ca4e4f29ec135b93f52a2d552521d73",
-  "notes": "No balanço, cada entrada conta ao seu próprio preço. Toque no preço de uma entrada para o corrigir.\nCorrigir uma entrada: o preço que escreve fica mesmo guardado como preço.\nChamadas em grupo até 15 pessoas, com controlo dos microfones, da câmara e do ecrã, e opção para poupar megas.\nPágina do grupo renovada, com as mensagens fixadas.",
-  "date": "2026-12-28T10:47:15.375Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.257.1.zip",
+  "sha256": "275d012bddc5528ecd4b8920aed7e64c862103bb75ad32eb6aaffcd7b8ee7f34",
+  "notes": "Os avisos aparecem agora em baixo, ao centro, como os do Android, e não tapam os botões.\nNos erros, o ícone vermelho fica alinhado com a primeira linha do texto.\nPara tirar um aviso, deslize-o para o lado ou para baixo.",
+  "date": "2026-12-28T16:33:53.820Z"
 }
