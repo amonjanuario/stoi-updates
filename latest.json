@@ -1,8 +1,8 @@
 {
-  "version": "4.258.0",
+  "version": "4.258.1",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.258.0.zip",
-  "sha256": "84e9b2abbe0a34933f465f81c8e26fe05c9a7e862d655b3a66fafb6d0c6819c0",
-  "notes": "Tema escuro: os cinzentos deixaram de puxar para o azul, em toda a app e na conversa do chat.\nO topo combina agora com a barra do relógio: carrinho branco, e Chat e Alertas em cinzento.\nO tema claro fica igual.",
-  "date": "2026-12-30T09:46:41.286Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.258.1.zip",
+  "sha256": "80702262e86fdebc54c4443cf825f0ccf659c2c4af55506925a7cad81e46c6ac",
+  "notes": "Alertas: o que marcar como visto já não volta sem haver nada de novo\nUm produto visto só avisa outra vez quando acaba, ou quando é reposto e volta a baixar\nComputador: Marcar tudo visto também limpa os avisos",
+  "date": "2026-12-30T11:28:55.628Z"
 }
