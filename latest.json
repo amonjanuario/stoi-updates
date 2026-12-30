@@ -1,8 +1,8 @@
 {
-  "version": "4.257.1",
+  "version": "4.258.0",
   "minApk": 179,
-  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.257.1.zip",
-  "sha256": "275d012bddc5528ecd4b8920aed7e64c862103bb75ad32eb6aaffcd7b8ee7f34",
-  "notes": "Os avisos aparecem agora em baixo, ao centro, como os do Android, e não tapam os botões.\nNos erros, o ícone vermelho fica alinhado com a primeira linha do texto.\nPara tirar um aviso, deslize-o para o lado ou para baixo.",
-  "date": "2026-12-28T16:33:53.820Z"
+  "url": "https://raw.githubusercontent.com/amonjanuario/stoi-updates/main/bundles/4.258.0.zip",
+  "sha256": "84e9b2abbe0a34933f465f81c8e26fe05c9a7e862d655b3a66fafb6d0c6819c0",
+  "notes": "Tema escuro: os cinzentos deixaram de puxar para o azul, em toda a app e na conversa do chat.\nO topo combina agora com a barra do relógio: carrinho branco, e Chat e Alertas em cinzento.\nO tema claro fica igual.",
+  "date": "2026-12-30T09:46:41.286Z"
 }
